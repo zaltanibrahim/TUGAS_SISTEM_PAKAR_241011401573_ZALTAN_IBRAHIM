@@ -1,0 +1,44 @@
+[
+  {
+    "test_id": "TC-01",
+    "scenario": "Gejala lengkap Hama Thrips dengan keyakinan tinggi",
+    "inputs": { "G01": 0.8, "G02": 1.0, "G03": 0.6 },
+    "expected_disease": "Hama Thrips (Thrips parvispinus)",
+    "expected_cf": 0.977
+  },
+  {
+    "test_id": "TC-02",
+    "scenario": "Gejala lengkap Virus Kuning (Gemini)",
+    "inputs": { "G03": 0.8, "G04": 1.0, "G05": 0.8 },
+    "expected_disease": "Penyakit Virus Kuning / Gemini (Begomovirus)",
+    "expected_cf": 0.9854
+  },
+  {
+    "test_id": "TC-03",
+    "scenario": "Gejala khas Antraknosa / Patek pada buah cabai",
+    "inputs": { "G07": 0.8, "G08": 0.8, "G09": 1.0 },
+    "expected_disease": "Penyakit Antraknosa / Patek (Colletotrichum spp.)",
+    "expected_cf": 0.987
+  },
+  {
+    "test_id": "TC-04",
+    "scenario": "Gejala khas Layu Bakteri (uji lendir positif)",
+    "inputs": { "G10": 0.8, "G11": 0.6, "G12": 1.0 },
+    "expected_disease": "Penyakit Layu Bakteri (Ralstonia solanacearum)",
+    "expected_cf": 0.9896
+  },
+  {
+    "test_id": "TC-05",
+    "scenario": "Gejala irisan (G01 & G04) untuk menguji peringkat CF",
+    "inputs": { "G01": 0.8, "G04": 0.8, "G06": 0.8 },
+    "expected_disease": "Hama Kutu Kebul (Bemisia tabaci)",
+    "expected_cf": 0.9194
+  },
+  {
+    "test_id": "TC-06",
+    "scenario": "Semua gejala dipilih 0 (Tidak mengalami)",
+    "inputs": {},
+    "expected_disease": "Tidak ada aturan yang cocok",
+    "expected_cf": 0.0
+  }
+]

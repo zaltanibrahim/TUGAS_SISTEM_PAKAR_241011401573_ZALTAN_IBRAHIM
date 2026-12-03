@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "domain": "Identifikasi Hama dan Penyakit Tanaman Cabai",
+    "reference": "Balai Penelitian Tanaman Sayuran (Balitsa) - Pedoman Pengendalian OPT Cabai Merah"
+  },
+  "confidence_scale": {
+    "0": { "label": "Tidak mengalami", "cf": 0.0 },
+    "1": { "label": "Sedikit yakin", "cf": 0.4 },
+    "2": { "label": "Cukup yakin", "cf": 0.6 },
+    "3": { "label": "Yakin", "cf": 0.8 },
+    "4": { "label": "Sangat yakin", "cf": 1.0 }
+  },
+  "symptoms": {
+    "G01": "Daun muda keriting dan menggulung ke atas",
+    "G02": "Terdapat bercak keperakan di permukaan bawah daun",
+    "G03": "Pertumbuhan tanaman kerdil dan pucuk mengering",
+    "G04": "Daun menguning dimulai dari pucuk lalu menyebar ke seluruh daun",
+    "G05": "Tulang daun menebal dan daun menggulung ke atas seperti mangkuk",
+    "G06": "Terdapat serangga kecil berwarna putih di balik daun",
+    "G07": "Terdapat bercak cokelat kehitaman melingkar pada buah",
+    "G08": "Buah membusuk basah dan mengering keriput di pohon",
+    "G09": "Terdapat titik-titik hitam (konidia) pada pusat bercak buah",
+    "G10": "Daun bagian bawah layu mendadak meski tanah cukup lembap",
+    "G11": "Pangkal batang berwarna cokelat kehitaman dan membusuk",
+    "G12": "Jika pangkal batang dipotong dan dicelup air, keluar lendir putih keruh"
+  },
+  "rules": [
+    {
+      "rule_id": "R01",
+      "disease_id": "P01",
+      "disease_name": "Hama Thrips (Thrips parvispinus)",
+      "conditions": [
+        { "symptom_id": "G01", "cf_expert": 0.8 },
+        { "symptom_id": "G02", "cf_expert": 0.9 },
+        { "symptom_id": "G03", "cf_expert": 0.6 }
+      ],
+      "solution": "Pasang perangkap likat biru/kuning, pangkas bagian terserang berat, dan semprot insektisida berbahan aktif abamektin atau spinosad sesuai dosis."
+    },
+    {
+      "rule_id": "R02",
+      "disease_id": "P02",
+      "disease_name": "Penyakit Virus Kuning / Gemini (Begomovirus)",
+      "conditions": [
+        { "symptom_id": "G04", "cf_expert": 0.9 },
+        { "symptom_id": "G05", "cf_expert": 0.8 },
+        { "symptom_id": "G03", "cf_expert": 0.7 }
+      ],
+      "solution": "Cabut dan musnahkan tanaman terinfeksi agar tidak menular, kendalikan vektor kutu kebul, serta gunakan pupuk daun untuk memperkuat tanaman sehat."
+    },
+    {
+      "rule_id": "R03",
+      "disease_id": "P03",
+      "disease_name": "Hama Kutu Kebul (Bemisia tabaci)",
+      "conditions": [
+        { "symptom_id": "G06", "cf_expert": 0.9 },
+        { "symptom_id": "G01", "cf_expert": 0.6 },
+        { "symptom_id": "G04", "cf_expert": 0.5 }
+      ],
+      "solution": "Gunakan mulsa plastik perak, pasang perangkap kuning, dan aplikasikan insektisida berbahan aktif imidakloprid atau tiametoksam secara bergilir."
+    },
+    {
+      "rule_id": "R04",
+      "disease_id": "P04",
+      "disease_name": "Penyakit Antraknosa / Patek (Colletotrichum spp.)",
+      "conditions": [
+        { "symptom_id": "G07", "cf_expert": 0.8 },
+        { "symptom_id": "G08", "cf_expert": 0.8 },
+        { "symptom_id": "G09", "cf_expert": 0.9 }
+      ],
+      "solution": "Petik dan musnahkan buah yang terinfeksi, perbaiki drainase/jarak tanam agar tidak lembap, dan semprot fungisida berbahan aktif mankozeb atau propineb."
+    },
+    {
+      "rule_id": "R05",
+      "disease_id": "P05",
+      "disease_name": "Penyakit Layu Bakteri (Ralstonia solanacearum)",
+      "conditions": [
+        { "symptom_id": "G10", "cf_expert": 0.8 },
+        { "symptom_id": "G11", "cf_expert": 0.7 },
+        { "symptom_id": "G12", "cf_expert": 0.95 }
+      ],
+      "solution": "Cabut tanaman sakit beserta tanah di sekitar perakaran, taburi kapur pertanian (dolomit) pada lubang bekas tanaman, dan gunakan agen hayati Trichoderma sp."
+    }
+  ]
+}
